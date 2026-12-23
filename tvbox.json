@@ -1,10 +1,6 @@
 {
   "storeHouse": [
     {
-      "sourceName": "健康家用",
-      "sourceUrl": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
-    },
-    {
       "sourceName": "Lightconer多仓",
       "sourceUrl": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json"
     },
@@ -83,6 +79,10 @@
     {
       "sourceName": "月光📚在线",
       "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"
+    },
+    {
+      "sourceName": "请勿贩卖📚在线",
+      "sourceUrl": "http://zhangqun1818.serv00.net/zq/api.json"
     },
     {
       "sourceName": "🚀高天流云",
